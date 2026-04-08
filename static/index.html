@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Smart Emergency Response System — AI-powered multi-agent emergency classification and response">
+    <title>🚨 Smart Emergency Response System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Main Container -->
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="header-brand">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                        <path d="M2 17l10 5 10-5" />
+                        <path d="M2 12l10 5 10-5" />
+                    </svg>
+                </div>
+                <div>
+                    <h1>Emergency Response System</h1>
+                    <p class="header-subtitle">AI-Powered Multi-Agent Emergency Intelligence</p>
+                </div>
+            </div>
+            <div class="header-status">
+                <div class="status-dot" id="statusDot"></div>
+                <span class="status-text" id="statusText">System Ready</span>
+            </div>
+        </header>
+
+        <!-- Input Section -->
+        <section class="input-section">
+            <div class="input-card glass-card">
+                <div class="input-wrapper">
+                    <div class="input-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                        </svg>
+                    </div>
+                    <input type="text" id="emergencyInput"
+                        placeholder='Describe your situation... e.g. "Flood in my area" or "Should I travel?"'
+                        autocomplete="off" />
+                    <button class="send-btn" id="sendBtn" title="Analyze">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13" />
+                            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="input-actions">
+                    <button class="sos-btn" id="sosBtn">
+                        <span class="sos-pulse"></span>
+                        <span class="sos-text">SOS</span>
+                    </button>
+                    <div class="location-info" id="locationInfo">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="14"
+                            height="14">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span id="locationText">Detecting location...</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loading State -->
+        <section class="loading-section" id="loadingSection" style="display: none;">
+            <div class="loading-card glass-card">
+                <div class="loading-spinner">
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                </div>
+                <div class="loading-steps" id="loadingSteps">
+                    <div class="step active" data-step="1">
+                        <div class="step-icon">🧠</div>
+                        <span>Orchestrator activated</span>
+                    </div>
+                    <div class="step" data-step="2">
+                        <div class="step-icon">🔍</div>
+                        <span>Analyzer classifying input</span>
+                    </div>
+                    <div class="step" data-step="3">
+                        <div class="step-icon">📍</div>
+                        <span>Location agent processing</span>
+                    </div>
+                    <div class="step" data-step="4">
+                        <div class="step-icon">🌦️</div>
+                        <span>Weather data fetching</span>
+                    </div>
+                    <div class="step" data-step="5">
+                        <div class="step-icon">📊</div>
+                        <span>Trend analysis running</span>
+                    </div>
+                    <div class="step" data-step="6">
+                        <div class="step-icon">⚠️</div>
+                        <span>Impact assessment</span>
+                    </div>
+                    <div class="step" data-step="7">
+                        <div class="step-icon">✅</div>
+                        <span>Decision engine finalizing</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section" id="resultsSection" style="display: none;">
+
+            <!-- Alert Banner -->
+            <div class="alert-banner" id="alertBanner" style="display: none;">
+                <div class="alert-icon">🚨</div>
+                <div class="alert-content" id="alertContent"></div>
+            </div>
+
+            <!-- Main Result Grid -->
+            <div class="result-grid">
+
+                <!-- Severity Card -->
+                <div class="result-card glass-card severity-card" id="severityCard">
+                    <div class="card-header">
+                        <span class="card-label">Impact Level</span>
+                    </div>
+                    <div class="severity-display">
+                        <div class="severity-badge" id="severityBadge">HIGH</div>
+                        <div class="severity-type" id="emergencyType">Flood</div>
+                        <div class="severity-score" id="severityScore">Score: 8/15</div>
+                    </div>
+                    <div class="severity-reasons" id="severityReasons"></div>
+                </div>
+
+                <!-- Advice Card -->
+                <div class="result-card glass-card advice-card">
+                    <div class="card-header">
+                        <span class="card-label">📋 Recommended Action</span>
+                    </div>
+                    <p class="advice-text" id="adviceText"></p>
+                    <div class="safety-steps" id="safetySteps"></div>
+                </div>
+
+                <!-- Weather Card -->
+                <div class="result-card glass-card weather-card">
+                    <div class="card-header">
+                        <span class="card-label">🌦️ Weather Conditions</span>
+                    </div>
+                    <div class="weather-grid" id="weatherGrid"></div>
+                    <div class="trend-alerts" id="trendAlerts"></div>
+                </div>
+
+                <!-- Relief Camps Card -->
+                <div class="result-card glass-card camps-card">
+                    <div class="card-header">
+                        <span class="card-label">🏕️ Nearest Relief Camps</span>
+                    </div>
+                    <div class="camps-list" id="campsList"></div>
+                </div>
+
+                <!-- Helplines Card -->
+                <div class="result-card glass-card helplines-card" id="helplinesCard" style="display: none;">
+                    <div class="card-header">
+                        <span class="card-label">📞 Emergency Helplines</span>
+                    </div>
+                    <div class="helplines-grid" id="helplinesGrid"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Smart Emergency Response System v1.0 — Multi-Agent Architecture</p>
+        </footer>
+
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>

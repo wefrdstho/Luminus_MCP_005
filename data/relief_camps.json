@@ -1,0 +1,112 @@
+[
+  {
+    "id": "camp_01",
+    "name": "Central Community Relief Shelter",
+    "type": "General",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "Town Hall Complex, MG Road, City Center",
+    "capacity": 500,
+    "facilities": ["Food", "Water", "Medical Aid", "Blankets"],
+    "contact": "+91-1800-000-001"
+  },
+  {
+    "id": "camp_02",
+    "name": "North Zone Emergency Camp",
+    "type": "Flood",
+    "lat": 13.0358,
+    "lon": 77.5970,
+    "address": "Government School Grounds, North District",
+    "capacity": 350,
+    "facilities": ["Food", "Water", "Boats", "Medical Aid"],
+    "contact": "+91-1800-000-002"
+  },
+  {
+    "id": "camp_03",
+    "name": "South District Relief Center",
+    "type": "General",
+    "lat": 12.9100,
+    "lon": 77.5800,
+    "address": "Community Hall, South Avenue, South District",
+    "capacity": 400,
+    "facilities": ["Food", "Water", "Shelter", "Counseling"],
+    "contact": "+91-1800-000-003"
+  },
+  {
+    "id": "camp_04",
+    "name": "East Wing Medical Relief Camp",
+    "type": "Medical",
+    "lat": 12.9850,
+    "lon": 77.6400,
+    "address": "District Hospital Annex, East Zone",
+    "capacity": 200,
+    "facilities": ["Medical Aid", "Ambulance", "ICU", "Pharmacy"],
+    "contact": "+91-1800-000-004"
+  },
+  {
+    "id": "camp_05",
+    "name": "West Side Evacuation Shelter",
+    "type": "Earthquake",
+    "lat": 12.9550,
+    "lon": 77.5400,
+    "address": "Open Grounds, West Industrial Area",
+    "capacity": 600,
+    "facilities": ["Food", "Water", "Tents", "Search & Rescue"],
+    "contact": "+91-1800-000-005"
+  },
+  {
+    "id": "camp_06",
+    "name": "Fire Safety & Relief Station",
+    "type": "Fire",
+    "lat": 12.9780,
+    "lon": 77.5720,
+    "address": "Fire Station Complex, Ring Road",
+    "capacity": 150,
+    "facilities": ["Fire Equipment", "Medical Aid", "Water", "Burn Care"],
+    "contact": "+91-1800-000-006"
+  },
+  {
+    "id": "camp_07",
+    "name": "Highway Emergency Response Unit",
+    "type": "Accident",
+    "lat": 13.0100,
+    "lon": 77.6500,
+    "address": "National Highway Service Area, KM 42",
+    "capacity": 100,
+    "facilities": ["Ambulance", "Trauma Care", "Towing", "First Aid"],
+    "contact": "+91-1800-000-007"
+  },
+  {
+    "id": "camp_08",
+    "name": "Cyclone & Storm Safe House",
+    "type": "Storm",
+    "lat": 12.9200,
+    "lon": 77.6200,
+    "address": "Reinforced Community Center, Lake Area",
+    "capacity": 450,
+    "facilities": ["Shelter", "Food", "Generator", "Communication"],
+    "contact": "+91-1800-000-008"
+  },
+  {
+    "id": "camp_09",
+    "name": "Riverside Flood Control Camp",
+    "type": "Flood",
+    "lat": 12.9650,
+    "lon": 77.6100,
+    "address": "Elevated School Campus, Riverside Ward",
+    "capacity": 300,
+    "facilities": ["Boats", "Life Jackets", "Food", "Dry Clothing"],
+    "contact": "+91-1800-000-009"
+  },
+  {
+    "id": "camp_10",
+    "name": "Multi-Hazard Central Command",
+    "type": "General",
+    "lat": 12.9500,
+    "lon": 77.5700,
+    "address": "District Admin Building, Main Square",
+    "capacity": 250,
+    "facilities": ["Coordination", "Communication", "Medical", "Supplies"],
+    "contact": "+91-1800-000-010"
+  }
+]

@@ -1,0 +1,64 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# ------------------------
+# Environment Variables
+# ------------------------
+.env
+
+# ------------------------
+# Model Files (VERY IMPORTANT)
+# ------------------------
+bert_model/
+*.pt
+*.bin
+
+# ------------------------
+# Data Files (optional)
+# ------------------------
+data/*.json
+!data/relief_camps.json
+
+# ------------------------
+# VS Code / IDE
+# ------------------------
+.vscode/
+.idea/
+
+# ------------------------
+# OS Files
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# Node / Frontend (if any)
+# ------------------------
+node_modules/
+
+# ------------------------
+# Logs
+# ------------------------
+logs/
+*.log
+
+# ------------------------
+# Cache
+# ------------------------
+.cache/
+# Training checkpoints (CRITICAL)
+results/
+*.safetensors
+*.pt
